@@ -2,10 +2,6 @@
 
 TripMate AI is a web-based travel planning app. Tell it where you're going, your dates, budget, and interests, and it uses Google Gemini to generate a personalized day-by-day itinerary — with optional flight search via SerpAPI and a follow-up chat assistant that knows the details of your trip.
 
-## Project info
-
-**URL**: https://lovable.dev/projects/40cee917-e05a-4a2b-afde-113ff710ac5b
-
 ## Tech stack
 
 - Vite
@@ -49,13 +45,9 @@ Each browser gets a shared 4-request trial (itinerary generation + chat messages
 
 There are several ways of editing this application.
 
-**Use Lovable**
-
-This project also syncs bidirectionally with [Lovable](https://lovable.dev/projects/40cee917-e05a-4a2b-afde-113ff710ac5b) — changes made there are committed automatically to this repo, and changes pushed here are reflected in Lovable.
-
 **Use your preferred IDE**
 
-Clone this repo, install dependencies, and start hacking as described above. Pushed changes are reflected in Lovable automatically.
+Clone this repo, install dependencies, and start hacking as described above.
 
 This repo also includes a `CLAUDE.md` with guidance for [Claude Code](https://claude.com/claude-code). Any local Claude Code project config under `.claude/` is personal to your machine and is gitignored, not committed.
 
@@ -75,8 +67,4 @@ This repo also includes a `CLAUDE.md` with guidance for [Claude Code](https://cl
 
 ## How can I deploy this project?
 
-Simply open [Lovable](https://lovable.dev/projects/40cee917-e05a-4a2b-afde-113ff710ac5b) and click on Share -> Publish.
-
-## I want to use a custom domain - is that possible?
-
-We don't support custom domains (yet). If you want to deploy your project under your own domain then we recommend using Netlify. Visit our docs for more details: [Custom domains](https://docs.lovable.dev/tips-tricks/custom-domain/)
+Run `npm run build` to produce a static build in `dist/`, then deploy that folder to your preferred static host (e.g. Netlify, Vercel, GitHub Pages).
